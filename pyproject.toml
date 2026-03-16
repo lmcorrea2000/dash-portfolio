@@ -1,0 +1,22 @@
+[project]
+name = "dash-portfolio"
+version = "0.1.0"
+description = "Dashboard de análise geográfica de cidades brasileiras"
+requires-python = ">=3.10"
+dependencies = [
+    "dash>=2.14",
+    "dash-bootstrap-components>=1.5",
+    "plotly>=5.18",
+    "pandas>=2.1",
+    "requests>=2.31",
+]
+
+[project.scripts]
+dashboard = "dashboard.app:main"
+
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

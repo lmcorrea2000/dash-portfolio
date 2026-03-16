@@ -1,0 +1,21 @@
+body {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+
+.sidebar {
+    background-color: #181825;
+    min-height: 100vh;
+    border-right: 1px solid #313244;
+}
+
+h2, h4 {
+    color: #cba6f7;
+}
+
+label {
+    color: #a6adc8;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
