@@ -11,8 +11,6 @@ REGIOES = ["Norte", "Nordeste", "Centro-Oeste", "Sudeste", "Sul"]
 
 INDICADORES = [
     {"label": "População", "value": "populacao"},
-    {"label": "IDH",       "value": "idh"},
-    {"label": "Área (km²)","value": "area_km2"},
 ]
 
 

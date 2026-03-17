@@ -10,8 +10,6 @@ import plotly.graph_objects as go
 
 INDICADORES = {
     "populacao": "População",
-    "idh": "IDH",
-    "area_km2": "Área (km²)",
 }
 
 
@@ -38,8 +36,6 @@ def build_map(df: pd.DataFrame, indicador: str = "populacao") -> go.Figure:
         hover_data={
             "estado": True,
             "populacao": ":,.0f",
-            "idh": True,
-            "area_km2": ":,.0f",
             "lat": False,
             "lon": False,
         },

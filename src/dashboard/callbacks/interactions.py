@@ -9,7 +9,7 @@ from dash import Input, Output, callback
 
 from dashboard.data.loader import get_capitais, filtrar_por_regiao
 from dashboard.components.map import build_map
-from dashboard.components.charts import build_bar_populacao, build_scatter_idh_pop
+from dashboard.components.charts import build_bar_populacao, build_scatter_pop_regiao
 
 
 def register_callbacks(app):
@@ -29,5 +29,5 @@ def register_callbacks(app):
         return (
             build_map(df, indicador),
             build_bar_populacao(df),
-            build_scatter_idh_pop(df),
+            build_scatter_pop_regiao(df),
         )

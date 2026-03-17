@@ -35,20 +35,19 @@ def build_bar_populacao(df: pd.DataFrame) -> go.Figure:
     return fig
 
 
-def build_scatter_idh_pop(df: pd.DataFrame) -> go.Figure:
-    """Scatter plot IDH x População."""
+def build_scatter_pop_regiao(df: pd.DataFrame) -> go.Figure:
+    """Scatter plot População por cidade, agrupado por região."""
     fig = px.scatter(
-        df,
+        df.sort_values("populacao", ascending=False),
         x="populacao_milhoes",
-        y="idh",
+        y="cidade",
         color="regiao",
-        size="area_km2",
         hover_name="cidade",
         color_discrete_sequence=px.colors.qualitative.Bold,
-        title="IDH x População (tamanho = área)",
+        title="População por Capital (milhões)",
         labels={
             "populacao_milhoes": "População (milhões)",
-            "idh": "IDH",
+            "cidade": "",
             "regiao": "Região",
         },
     )
